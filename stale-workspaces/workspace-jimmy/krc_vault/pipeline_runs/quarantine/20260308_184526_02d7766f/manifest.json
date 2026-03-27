@@ -1,0 +1,63 @@
+{
+  "run_id": "20260308_184526_02d7766f",
+  "source_id": "fathom_02d7766f6e97cd2b",
+  "source_kind": "fathom_share_url",
+  "reprocess": true,
+  "created_at": "2026-03-08T23:45:26.825867+00:00",
+  "updated_at": "2026-03-08T23:45:26.825873+00:00",
+  "current_stage": "donald",
+  "stage_status": {
+    "donald": {
+      "status": "pending",
+      "canonical_input_path": "/home/openclaw_agent_1/krc_vault/pipeline_runs/runs/20260308_184526_02d7766f/stage_inputs/donald_url_intake.json",
+      "canonical_output_path": null,
+      "started_at": "2026-03-08T23:45:26.840181+00:00",
+      "completed_at": null,
+      "handoff_message": null
+    },
+    "mark": {
+      "status": "pending",
+      "canonical_input_path": null,
+      "canonical_output_path": null,
+      "started_at": null,
+      "completed_at": null,
+      "handoff_message": null
+    },
+    "bob": {
+      "status": "pending",
+      "canonical_input_path": null,
+      "canonical_output_path": null,
+      "started_at": null,
+      "completed_at": null,
+      "handoff_message": null
+    },
+    "hook": {
+      "status": "pending",
+      "canonical_input_path": null,
+      "canonical_output_path": null,
+      "started_at": null,
+      "completed_at": null,
+      "handoff_message": null
+    },
+    "jimmy": {
+      "status": "pending",
+      "canonical_input_path": null,
+      "canonical_output_path": null,
+      "started_at": null,
+      "completed_at": null,
+      "handoff_message": null
+    }
+  },
+  "flags": [],
+  "errors": {
+    "stage": "donald",
+    "step": "pipeline",
+    "error_message": "donald_process_failed rc=3 err=",
+    "log_path": "/home/openclaw_agent_1/krc_vault/pipeline_runs/logs/20260308_184526_02d7766f.log",
+    "ts": "2026-03-08T23:45:27.280648+00:00"
+  },
+  "meta": {
+    "chat_policy": "one_line_only",
+    "pipeline_mode": "single_direction_no_revision_loop"
+  }
+}

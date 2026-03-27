@@ -1,0 +1,84 @@
+{
+  "run_id": "20260309_023755_b0fb2a72",
+  "source_id": "fathom_b0fb2a72fa14926e",
+  "source_kind": "fathom_share_url",
+  "reprocess": true,
+  "created_at": "2026-03-09T07:37:55.401161+00:00",
+  "updated_at": "2026-03-09T07:37:55.401167+00:00",
+  "current_stage": "bob",
+  "stage_status": {
+    "donald": {
+      "status": "done",
+      "canonical_input_path": "/home/openclaw_agent_1/krc_vault/pipeline_runs/runs/20260309_023755_b0fb2a72/stage_inputs/donald_url_intake.json",
+      "canonical_output_path": "/home/openclaw_agent_1/krc_vault/pipeline_runs/runs/20260309_023755_b0fb2a72/stage_outputs/donald_canonical.json",
+      "started_at": "2026-03-09T07:37:55.413920+00:00",
+      "completed_at": "2026-03-09T07:37:56.711986+00:00",
+      "handoff_message": "RUN_ID=20260309_023755_b0fb2a72 STAGE=DONALD_DONE"
+    },
+    "mark": {
+      "status": "done",
+      "canonical_input_path": "/home/openclaw_agent_1/krc_vault/pipeline_runs/runs/20260309_023755_b0fb2a72/stage_outputs/donald_canonical.json",
+      "canonical_output_path": "/home/openclaw_agent_1/krc_vault/pipeline_runs/runs/20260309_023755_b0fb2a72/stage_outputs/mark_body.md",
+      "started_at": "2026-03-09T07:37:56.724665+00:00",
+      "completed_at": "2026-03-09T07:41:54.485198+00:00",
+      "handoff_message": "RUN_ID=20260309_023755_b0fb2a72 STAGE=MARK_DONE"
+    },
+    "bob": {
+      "status": "pending",
+      "canonical_input_path": "/home/openclaw_agent_1/krc_vault/pipeline_runs/runs/20260309_023755_b0fb2a72/stage_outputs/mark_body.md",
+      "canonical_output_path": null,
+      "started_at": "2026-03-09T08:40:07.880627+00:00",
+      "completed_at": null,
+      "handoff_message": null
+    },
+    "hook": {
+      "status": "pending",
+      "canonical_input_path": null,
+      "canonical_output_path": null,
+      "started_at": null,
+      "completed_at": null,
+      "handoff_message": null
+    },
+    "jimmy": {
+      "status": "pending",
+      "canonical_input_path": null,
+      "canonical_output_path": null,
+      "started_at": null,
+      "completed_at": null,
+      "handoff_message": null
+    }
+  },
+  "flags": [
+    {
+      "flag_code": "DONALD_ZERO_NUGGET_FALLBACK",
+      "stage": "donald",
+      "severity": "warn",
+      "short_note": "No nuggets returned, generated deterministic fallback nugget",
+      "ts": "2026-03-09T07:37:56.707509+00:00"
+    }
+  ],
+  "errors": {
+    "stage": "bob",
+    "step": "pipeline",
+    "error_message": "agent_call_failed agent=bob rc=1 err=outer/deepseek/deepseek-chat-v3-0324: session file locked (timeout 10000ms): pid=53703 /home/openclaw_agent_1/.openclaw/agents/bob/sessions/4458f5ca-0536-482e-9a02-2fd6f3f2594a.jsonl.lock (timeout) | openrouter/anthropic/claude-sonnet-4.6: session file locked (timeout 10000ms): pid=53703 /home/openclaw_agent_1/.openclaw/agents/bob/sessions/4458f5ca-0536-482e-9a02-2fd6f3f2594a.jsonl.lock (timeout)\n",
+    "log_path": "/home/openclaw_agent_1/krc_vault/pipeline_runs/logs/20260309_023755_b0fb2a72.log",
+    "ts": "2026-03-09T08:47:59.348487+00:00"
+  },
+  "meta": {
+    "chat_policy": "one_line_only",
+    "pipeline_mode": "single_direction_no_revision_loop"
+  },
+  "metrics": {
+    "events": [
+      {
+        "ts": "2026-03-09T07:41:54.485149+00:00",
+        "run_id": "20260309_023755_b0fb2a72",
+        "stage": "mark",
+        "model": "openrouter/moonshotai/kimi-k2-thinking",
+        "failure_code": null,
+        "raw_path": "/home/openclaw_agent_1/krc_vault/pipeline_runs/raw_outputs/20260309_023755_b0fb2a72/mark_raw.txt",
+        "canonical_path": "/home/openclaw_agent_1/krc_vault/pipeline_runs/runs/20260309_023755_b0fb2a72/stage_outputs/mark_body.md"
+      }
+    ]
+  }
+}
